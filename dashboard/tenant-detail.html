@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marie Uwimana - Tenant Details | TMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/tenant-detail.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 4V20M20 20L8 8M20 20L32 8M20 20L4 20M20 20L36 20M20 20L8 32M20 20L32 32M20 20V36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item" title="Dashboard">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" title="Properties">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                    <span>Properties</span>
+                </a>
+                <a href="#" class="nav-item" title="Units">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <path d="M3 9h18"/>
+                        <path d="M9 21V9"/>
+                    </svg>
+                    <span>Units</span>
+                </a>
+                <a href="tenants.html" class="nav-item active" title="Tenants">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <span>Tenants</span>
+                </a>
+                <a href="#" class="nav-item" title="Contracts">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                    <span>Contracts</span>
+                </a>
+                <a href="#" class="nav-item" title="Payments">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="1" y="4" width="22" height="16" rx="2"/>
+                        <line x1="1" y1="10" x2="23" y2="10"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+                <a href="#" class="nav-item" title="Complaints">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    <span>Complaints</span>
+                </a>
+                <a href="reminders.html" class="nav-item" title="Announcements">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                    </svg>
+                    <span>Announcements</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item" title="Settings">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                    <span>Settings</span>
+                </a>
+                <a href="#" class="nav-item" title="Help">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                    <span>Help</span>
+                </a>
+                <div class="user-avatar-sidebar" title="Jean Claude">
+                    <div class="avatar-placeholder">JC</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <a href="tenants.html" class="back-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                        Back to Tenants
+                    </a>
+                </div>
+                <div class="header-right">
+                    <div class="header-search">
+                        <input type="text" placeholder="Search Anything..." class="search-input">
+                        <button class="search-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <button class="header-icon-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </button>
+                    <button class="header-icon-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notification-badge"></span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content">
+                <!-- Tenant Profile Header -->
+                <div class="profile-header">
+                    <div class="profile-main">
+                        <div class="profile-avatar">
+                            <span class="avatar-initials">MU</span>
+                            <span class="status-indicator active"></span>
+                        </div>
+                        <div class="profile-info">
+                            <div class="profile-name-row">
+                                <h1 class="profile-name">Marie Uwimana</h1>
+                                <span class="status-badge active">Active</span>
+                            </div>
+                            <p class="profile-id">Tenant ID: TEN-001</p>
+                            <div class="profile-meta">
+                                <span class="meta-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                        <polyline points="9 22 9 12 15 12 15 22"/>
+                                    </svg>
+                                    Kigali Heights, Unit F3-02
+                                </span>
+                                <span class="meta-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                        <line x1="16" y1="2" x2="16" y2="6"/>
+                                        <line x1="8" y1="2" x2="8" y2="6"/>
+                                        <line x1="3" y1="10" x2="21" y2="10"/>
+                                    </svg>
+                                    Member since Jan 15, 2023
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="profile-actions">
+                        <button class="btn-secondary" id="sendReminderBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3z"/>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                            </svg>
+                            Send Reminder
+                        </button>
+                        <button class="btn-secondary" id="editTenantBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                            </svg>
+                            Edit Profile
+                        </button>
+                        <button class="btn-icon-only" id="moreActionsBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="1"/>
+                                <circle cx="19" cy="12" r="1"/>
+                                <circle cx="5" cy="12" r="1"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tabs Navigation -->
+                <div class="tabs-container">
+                    <nav class="tabs-nav">
+                        <button class="tab-btn active" data-tab="overview">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                                <rect x="14" y="14" width="7" height="7" rx="1"/>
+                            </svg>
+                            Overview
+                        </button>
+                        <button class="tab-btn" data-tab="personal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            Personal Info
+                        </button>
+                        <button class="tab-btn" data-tab="contract">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                            Contract
+                        </button>
+                        <button class="tab-btn" data-tab="payments">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="4" width="22" height="16" rx="2"/>
+                                <line x1="1" y1="10" x2="23" y2="10"/>
+                            </svg>
+                            Payments
+                            <span class="tab-badge">12</span>
+                        </button>
+                        <button class="tab-btn" data-tab="complaints">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                            Complaints
+                            <span class="tab-badge">2</span>
+                        </button>
+                        <button class="tab-btn" data-tab="activity">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                            Activity
+                        </button>
+                    </nav>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="tabs-content">
+                    <!-- Overview Tab -->
+                    <div class="tab-panel active" id="overview-tab">
+                        <!-- Quick Stats -->
+                        <div class="quick-stats">
+                            <div class="quick-stat-card">
+                                <div class="stat-icon green">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="1" y="4" width="22" height="16" rx="2"/>
+                                        <line x1="1" y1="10" x2="23" y2="10"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-details">
+                                    <span class="stat-value">RWF 450,000</span>
+                                    <span class="stat-label">Monthly Rent</span>
+                                </div>
+                            </div>
+                            <div class="quick-stat-card">
+                                <div class="stat-icon blue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-details">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">Payments Made</span>
+                                </div>
+                            </div>
+                            <div class="quick-stat-card">
+                                <div class="stat-icon orange">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-details">
+                                    <span class="stat-value">Mar 28</span>
+                                    <span class="stat-label">Next Due Date</span>
+                                </div>
+                            </div>
+                            <div class="quick-stat-card">
+                                <div class="stat-icon purple">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-details">
+                                    <span class="stat-value">11 months</span>
+                                    <span class="stat-label">Contract Remaining</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Overview Cards Grid -->
+                        <div class="overview-grid">
+                            <!-- Quick Info Card -->
+                            <div class="overview-card">
+                                <div class="overview-card-header">
+                                    <h3>Quick Information</h3>
+                                    <button class="btn-link" data-tab-trigger="personal">View All</button>
+                                </div>
+                                <div class="overview-card-body">
+                                    <div class="quick-info-item">
+                                        <div class="quick-info-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="quick-info-content">
+                                            <span class="quick-info-label">Phone</span>
+                                            <span class="quick-info-value">+250 788 123 456</span>
+                                        </div>
+                                    </div>
+                                    <div class="quick-info-item">
+                                        <div class="quick-info-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                                <polyline points="22,6 12,13 2,6"/>
+                                            </svg>
+                                        </div>
+                                        <div class="quick-info-content">
+                                            <span class="quick-info-label">Email</span>
+                                            <span class="quick-info-value">marie.u@email.com</span>
+                                        </div>
+                                    </div>
+                                    <div class="quick-info-item">
+                                        <div class="quick-info-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                                <line x1="3" y1="10" x2="21" y2="10"/>
+                                            </svg>
+                                        </div>
+                                        <div class="quick-info-content">
+                                            <span class="quick-info-label">Lease Period</span>
+                                            <span class="quick-info-value">Jan 2023 - Jan 2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Payments Card -->
+                            <div class="overview-card">
+                                <div class="overview-card-header">
+                                    <h3>Recent Payments</h3>
+                                    <button class="btn-link" data-tab-trigger="payments">View All</button>
+                                </div>
+                                <div class="overview-card-body no-padding">
+                                    <div class="mini-payment-list">
+                                        <div class="mini-payment-item">
+                                            <div class="mini-payment-status paid"></div>
+                                            <div class="mini-payment-info">
+                                                <span class="mini-payment-month">March 2024</span>
+                                                <span class="mini-payment-date">Paid Mar 15</span>
+                                            </div>
+                                            <span class="mini-payment-amount">RWF 450,000</span>
+                                        </div>
+                                        <div class="mini-payment-item">
+                                            <div class="mini-payment-status paid"></div>
+                                            <div class="mini-payment-info">
+                                                <span class="mini-payment-month">February 2024</span>
+                                                <span class="mini-payment-date">Paid Feb 20</span>
+                                            </div>
+                                            <span class="mini-payment-amount">RWF 450,000</span>
+                                        </div>
+                                        <div class="mini-payment-item">
+                                            <div class="mini-payment-status paid"></div>
+                                            <div class="mini-payment-info">
+                                                <span class="mini-payment-month">January 2024</span>
+                                                <span class="mini-payment-date">Paid Jan 25</span>
+                                            </div>
+                                            <span class="mini-payment-amount">RWF 450,000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Activity Card -->
+                            <div class="overview-card wide">
+                                <div class="overview-card-header">
+                                    <h3>Recent Activity</h3>
+                                    <button class="btn-link" data-tab-trigger="activity">View All</button>
+                                </div>
+                                <div class="overview-card-body no-padding">
+                                    <div class="mini-timeline">
+                                        <div class="mini-timeline-item">
+                                            <div class="mini-timeline-dot payment"></div>
+                                            <div class="mini-timeline-content">
+                                                <span class="mini-timeline-text">Payment proof submitted for March rent</span>
+                                                <span class="mini-timeline-time">2 days ago</span>
+                                            </div>
+                                        </div>
+                                        <div class="mini-timeline-item">
+                                            <div class="mini-timeline-dot reminder"></div>
+                                            <div class="mini-timeline-content">
+                                                <span class="mini-timeline-text">Payment reminder sent via email</span>
+                                                <span class="mini-timeline-time">1 week ago</span>
+                                            </div>
+                                        </div>
+                                        <div class="mini-timeline-item">
+                                            <div class="mini-timeline-dot complaint"></div>
+                                            <div class="mini-timeline-content">
+                                                <span class="mini-timeline-text">Complaint resolved: Water pressure issue</span>
+                                                <span class="mini-timeline-time">2 weeks ago</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personal Info Tab -->
+                    <div class="tab-panel" id="personal-tab">
+                        <div class="tab-panel-grid">
+                            <!-- Personal Information -->
+                            <div class="detail-card">
+                                <div class="card-header">
+                                    <h2 class="card-title">Personal Information</h2>
+                                    <button class="btn-edit">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                                        </svg>
+                                        Edit
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <div class="info-grid">
+                                        <div class="info-item">
+                                            <span class="info-label">Full Name</span>
+                                            <span class="info-value">Marie Uwimana</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Phone Number</span>
+                                            <span class="info-value">
+                                                <a href="tel:+250788123456">+250 788 123 456</a>
+                                            </span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Email Address</span>
+                                            <span class="info-value">
+                                                <a href="mailto:marie.u@email.com">marie.u@email.com</a>
+                                            </span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">National ID</span>
+                                            <span class="info-value">1 1990 8 0012345 6 78</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Preferred Language</span>
+                                            <span class="info-value">English</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Date of Birth</span>
+                                            <span class="info-value">August 15, 1990</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Emergency Contact -->
+                            <div class="detail-card">
+                                <div class="card-header">
+                                    <h2 class="card-title">Emergency Contact</h2>
+                                    <button class="btn-edit">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                                        </svg>
+                                        Edit
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <div class="emergency-contact-card">
+                                        <div class="emergency-avatar">JP</div>
+                                        <div class="emergency-info">
+                                            <h4>Jean Pierre Uwimana</h4>
+                                            <span class="emergency-relation">Brother</span>
+                                        </div>
+                                        <a href="tel:+250788987654" class="emergency-phone">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                            </svg>
+                                            +250 788 987 654
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contract Tab -->
+                    <div class="tab-panel" id="contract-tab">
+                        <div class="contract-header-card">
+                            <div class="contract-badge-row">
+                                <span class="status-badge active">Active Contract</span>
+                                <span class="contract-id">CON-2023-0045</span>
+                            </div>
+                            <div class="contract-progress">
+                                <div class="contract-progress-info">
+                                    <span>Contract Progress</span>
+                                    <span>13 of 24 months completed</span>
+                                </div>
+                                <div class="contract-progress-bar">
+                                    <div class="contract-progress-fill" style="width: 54%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-panel-grid">
+                            <!-- Property Details -->
+                            <div class="detail-card">
+                                <div class="card-header">
+                                    <h2 class="card-title">Property Details</h2>
+                                </div>
+                                <div class="card-body">
+                                    <div class="property-showcase">
+                                        <div class="property-image">
+                                            <div class="property-image-placeholder">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                                    <polyline points="9 22 9 12 15 12 15 22"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="property-details">
+                                            <h3>Kigali Heights</h3>
+                                            <p class="property-address">KG 7 Ave, Kigali</p>
+                                            <div class="property-unit-badge">Unit F3-02</div>
+                                            <p class="property-desc">Floor 3, Unit 2 - 2 Bedroom Apartment</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contract Terms -->
+                            <div class="detail-card">
+                                <div class="card-header">
+                                    <h2 class="card-title">Contract Terms</h2>
+                                    <button class="btn-link">View Full Contract</button>
+                                </div>
+                                <div class="card-body">
+                                    <div class="info-grid">
+                                        <div class="info-item">
+                                            <span class="info-label">Start Date</span>
+                                            <span class="info-value">January 15, 2023</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">End Date</span>
+                                            <span class="info-value">January 14, 2025</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Monthly Rent</span>
+                                            <span class="info-value highlight">RWF 450,000</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Payment Schedule</span>
+                                            <span class="info-value">Monthly (Due on 28th)</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Security Deposit</span>
+                                            <span class="info-value">RWF 900,000 (2 months)</span>
+                                        </div>
+                                        <div class="info-item">
+                                            <span class="info-label">Contract Duration</span>
+                                            <span class="info-value">24 months</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payments Tab -->
+                    <div class="tab-panel" id="payments-tab">
+                        <!-- Payment Summary -->
+                        <div class="payment-summary-cards">
+                            <div class="payment-summary-card success">
+                                <div class="payment-summary-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                </div>
+                                <div class="payment-summary-info">
+                                    <span class="payment-summary-value">RWF 5,400,000</span>
+                                    <span class="payment-summary-label">Total Paid</span>
+                                </div>
+                            </div>
+                            <div class="payment-summary-card pending">
+                                <div class="payment-summary-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                </div>
+                                <div class="payment-summary-info">
+                                    <span class="payment-summary-value">RWF 0</span>
+                                    <span class="payment-summary-label">Outstanding Balance</span>
+                                </div>
+                            </div>
+                            <div class="payment-summary-card info">
+                                <div class="payment-summary-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                        <line x1="16" y1="2" x2="16" y2="6"/>
+                                        <line x1="8" y1="2" x2="8" y2="6"/>
+                                        <line x1="3" y1="10" x2="21" y2="10"/>
+                                    </svg>
+                                </div>
+                                <div class="payment-summary-info">
+                                    <span class="payment-summary-value">100%</span>
+                                    <span class="payment-summary-label">On-time Payment Rate</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment List -->
+                        <div class="detail-card">
+                            <div class="card-header">
+                                <h2 class="card-title">Payment History</h2>
+                                <button class="btn-primary-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                    Export
+                                </button>
+                            </div>
+                            <div class="card-body no-padding">
+                                <div class="payment-list">
+                                    <div class="payment-item upcoming">
+                                        <div class="payment-icon pending">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <circle cx="12" cy="12" r="10"/>
+                                                <polyline points="12 6 12 12 16 14"/>
+                                            </svg>
+                                        </div>
+                                        <div class="payment-details">
+                                            <span class="payment-month">April 2024</span>
+                                            <span class="payment-date">Due on Apr 28, 2024</span>
+                                        </div>
+                                        <div class="payment-amount">
+                                            <span class="amount">RWF 450,000</span>
+                                            <span class="status-badge pending">Upcoming</span>
+                                        </div>
+                                    </div>
+                                    <div class="payment-item">
+                                        <div class="payment-icon paid">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </div>
+                                        <div class="payment-details">
+                                            <span class="payment-month">March 2024</span>
+                                            <span class="payment-date">Paid on Mar 15, 2024</span>
+                                        </div>
+                                        <div class="payment-amount">
+                                            <span class="amount">RWF 450,000</span>
+                                            <span class="status-badge paid">Paid</span>
+                                        </div>
+                                    </div>
+                                    <div class="payment-item">
+                                        <div class="payment-icon paid">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </div>
+                                        <div class="payment-details">
+                                            <span class="payment-month">February 2024</span>
+                                            <span class="payment-date">Paid on Feb 20, 2024</span>
+                                        </div>
+                                        <div class="payment-amount">
+                                            <span class="amount">RWF 450,000</span>
+                                            <span class="status-badge paid">Paid</span>
+                                        </div>
+                                    </div>
+                                    <div class="payment-item">
+                                        <div class="payment-icon paid">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </div>
+                                        <div class="payment-details">
+                                            <span class="payment-month">January 2024</span>
+                                            <span class="payment-date">Paid on Jan 25, 2024</span>
+                                        </div>
+                                        <div class="payment-amount">
+                                            <span class="amount">RWF 450,000</span>
+                                            <span class="status-badge paid">Paid</span>
+                                        </div>
+                                    </div>
+                                    <div class="payment-item">
+                                        <div class="payment-icon paid">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </div>
+                                        <div class="payment-details">
+                                            <span class="payment-month">December 2023</span>
+                                            <span class="payment-date">Paid on Dec 18, 2023</span>
+                                        </div>
+                                        <div class="payment-amount">
+                                            <span class="amount">RWF 450,000</span>
+                                            <span class="status-badge paid">Paid</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Complaints Tab -->
+                    <div class="tab-panel" id="complaints-tab">
+                        <div class="complaints-header">
+                            <div class="complaints-stats">
+                                <div class="complaint-stat">
+                                    <span class="complaint-stat-value">2</span>
+                                    <span class="complaint-stat-label">Total Complaints</span>
+                                </div>
+                                <div class="complaint-stat">
+                                    <span class="complaint-stat-value resolved">2</span>
+                                    <span class="complaint-stat-label">Resolved</span>
+                                </div>
+                                <div class="complaint-stat">
+                                    <span class="complaint-stat-value pending">0</span>
+                                    <span class="complaint-stat-label">Pending</span>
+                                </div>
+                            </div>
+                            <button class="btn-primary-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="5" x2="12" y2="19"/>
+                                    <line x1="5" y1="12" x2="19" y2="12"/>
+                                </svg>
+                                New Complaint
+                            </button>
+                        </div>
+
+                        <div class="complaints-list">
+                            <div class="complaint-card">
+                                <div class="complaint-card-header">
+                                    <div class="complaint-card-title">
+                                        <span class="complaint-icon resolved">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </span>
+                                        <div>
+                                            <h4>Water pressure issue</h4>
+                                            <span class="complaint-meta">Submitted Feb 10, 2024</span>
+                                        </div>
+                                    </div>
+                                    <span class="status-badge resolved">Resolved</span>
+                                </div>
+                                <div class="complaint-card-body">
+                                    <p>Low water pressure in the bathroom shower. The issue was reported and fixed by maintenance on Feb 15, 2024.</p>
+                                </div>
+                                <div class="complaint-card-footer">
+                                    <span class="complaint-resolution">Resolved in 5 days</span>
+                                </div>
+                            </div>
+
+                            <div class="complaint-card">
+                                <div class="complaint-card-header">
+                                    <div class="complaint-card-title">
+                                        <span class="complaint-icon resolved">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="20 6 9 17 4 12"/>
+                                            </svg>
+                                        </span>
+                                        <div>
+                                            <h4>Broken door handle</h4>
+                                            <span class="complaint-meta">Submitted Nov 5, 2023</span>
+                                        </div>
+                                    </div>
+                                    <span class="status-badge resolved">Resolved</span>
+                                </div>
+                                <div class="complaint-card-body">
+                                    <p>The main entrance door handle was loose and needed replacement. Maintenance replaced it on Nov 8, 2023.</p>
+                                </div>
+                                <div class="complaint-card-footer">
+                                    <span class="complaint-resolution">Resolved in 3 days</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity Tab -->
+                    <div class="tab-panel" id="activity-tab">
+                        <div class="activity-filters">
+                            <button class="activity-filter active" data-filter="all">All Activity</button>
+                            <button class="activity-filter" data-filter="payment">Payments</button>
+                            <button class="activity-filter" data-filter="reminder">Reminders</button>
+                            <button class="activity-filter" data-filter="complaint">Complaints</button>
+                            <button class="activity-filter" data-filter="contract">Contract</button>
+                        </div>
+
+                        <div class="timeline-full">
+                            <div class="timeline-item" data-type="payment">
+                                <div class="timeline-marker payment"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Payment proof submitted</span>
+                                        <span class="timeline-date">Mar 15, 2024 at 10:30 AM</span>
+                                    </div>
+                                    <p class="timeline-desc">March rent payment - RWF 450,000</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-type="reminder">
+                                <div class="timeline-marker reminder"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Payment reminder sent</span>
+                                        <span class="timeline-date">Mar 10, 2024 at 9:00 AM</span>
+                                    </div>
+                                    <p class="timeline-desc">March rent reminder via email</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-type="payment">
+                                <div class="timeline-marker payment"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Payment approved</span>
+                                        <span class="timeline-date">Feb 21, 2024 at 2:15 PM</span>
+                                    </div>
+                                    <p class="timeline-desc">February rent payment confirmed</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-type="complaint">
+                                <div class="timeline-marker complaint"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Complaint resolved</span>
+                                        <span class="timeline-date">Feb 15, 2024 at 4:00 PM</span>
+                                    </div>
+                                    <p class="timeline-desc">Water pressure issue fixed by maintenance team</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-type="complaint">
+                                <div class="timeline-marker complaint"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Complaint submitted</span>
+                                        <span class="timeline-date">Feb 10, 2024 at 11:20 AM</span>
+                                    </div>
+                                    <p class="timeline-desc">Water pressure issue reported</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-type="contract">
+                                <div class="timeline-marker contract"></div>
+                                <div class="timeline-card">
+                                    <div class="timeline-card-header">
+                                        <span class="timeline-title">Contract renewed</span>
+                                        <span class="timeline-date">Jan 10, 2024 at 3:00 PM</span>
+                                    </div>
+                                    <p class="timeline-desc">12-month contract renewal signed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/tenant-detail.js"></script>
+</body>
+</html>
